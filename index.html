@@ -3,11 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
 <title>단우주</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p class="soon">준비 중</p>
+
+<!-- 1. 웹소설 저장 페이지 -->
+<main id="book" class="book">
+  <!-- 저장 페이지 이미지 (img/page.jpg). '핸드폰' 글자 위에 투명한 누름 영역이 있어요 -->
+  <article class="pg">
+    <img src="img/page.jpg" alt="단 하나의 우주 — 짝. 소리가 먼저였다. … 그때, 주머니 속 핸드폰이 짧게 울렸다." width="1067" height="1475">
+    <a class="link pg-hit" href="#phone" role="button" aria-label="핸드폰"></a>
+  </article>
+</main>
+
+<!-- 2. 단말기 -->
+<section id="desk" class="desk" aria-hidden="true">
+  <button class="back-book" id="toBook" type="button">돌아가기</button>
+  <div class="fit" id="fit">
+    <div class="dev" id="dev">
+      <!-- 후면 -->
+      <div class="face rear" id="rear">
+        <div class="cam">
+          <i class="lens l1"></i><i class="lens l2"></i><i class="flash"></i><i class="mic"></i>
+        </div>
+        <div class="seam s1"></div><div class="seam s2"></div>
+        <div class="plate"><span>DW-21</span><span>MODEL K-40 · 5G</span></div>
+        <div class="tap-hint">눌러서 뒤집기</div>
+      </div>
+      <!-- 전면 -->
+      <div class="face front hide" id="front">
+        <div class="earpiece"></div>
+        <div class="led" id="led"></div>
+        <div class="screen" id="screen">
+          <div class="scr-off"></div>
+          <div class="ui" id="ui"></div>
+        </div>
+      </div>
+      <!-- 측면 디테일 -->
+      <i class="btn b-pwr"></i><i class="btn b-v1"></i><i class="btn b-v2"></i>
+      <i class="port"></i><i class="grill g1"></i><i class="grill g2"></i>
+    </div>
+  </div>
+</section>
+
 <script src="data.js"></script>
 <script src="app.js"></script>
 </body>
