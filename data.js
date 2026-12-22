@@ -68,7 +68,7 @@ const MSG_TODAY = { d: "12.24", weekday: 5 };
 //   - me가 없으면 상대가 보낸 문자예요. read:false가 없으면 읽은 문자예요.
 //   - 줄바꿈은 \n
 const THREADS = [
-{ id: "park", name: "박 아저씨", kind: "person", tel: "010-0417-2290", msgs: [
+{ id: "park", name: "박 아저씨", kind: "person", tel: "010-0000-2290", msgs: [
   { d: "12.13", t: "21:40", text: "내일 7시 창고" },
   { d: "12.13", t: "21:52", me: true, text: "네" },
   { d: "12.15", t: "14:03", text: "어디냐" },
@@ -95,7 +95,7 @@ const THREADS = [
   { d: "12.24", t: "17:55", text: "수리점 건 7시 전에 끝내" },
   { d: "12.24", t: "17:58", me: true, text: "네" }
 ]},
-{ id: "choi", name: "최 아저씨", kind: "person", tel: "010-0352-8814", msgs: [
+{ id: "choi", name: "최 아저씨", kind: "person", tel: "010-0000-8814", msgs: [
   { d: "12.10", t: "16:12", text: "우주야~ 올 때 커피 두 잔. 단 걸로" },
   { d: "12.10", t: "16:13", me: true, text: "네" },
   { d: "12.10", t: "16:13", text: "돈은 나중에 ㅋㅋ" },
@@ -107,7 +107,7 @@ const THREADS = [
   { d: "12.24", t: "15:26", me: true, text: "없어요" },
   { d: "12.24", t: "15:26", text: "농담이야 임마" }
 ]},
-{ id: "jang", name: "장 아저씨", kind: "person", tel: "010-0298-0051", msgs: [
+{ id: "jang", name: "장 아저씨", kind: "person", tel: "010-0000-0051", msgs: [
   { d: "12.11", t: "09:05", text: "오전 중에 사무실." },
   { d: "12.11", t: "09:06", me: true, text: "네." },
   { d: "12.17", t: "20:31", text: "어디야" },
@@ -116,7 +116,7 @@ const THREADS = [
   { d: "12.24", t: "13:47", me: true, text: "케이크 문 앞에 두고 왔어요." },
   { d: "12.24", t: "14:30", text: "받았다." }
 ]},
-{ id: "taeo", name: "태오", kind: "person", tel: "010-0764-3317", msgs: [
+{ id: "taeo", name: "태오", kind: "person", tel: "010-0000-3317", msgs: [
   { d: "12.12", t: "01:14", text: "야 너 아직 안자지" },
   { d: "12.12", t: "01:14", text: "대기실 열쇠 어디 뒀냐" },
   { d: "12.12", t: "01:20", me: true, text: "문 옆 서랍이요" },
@@ -130,7 +130,7 @@ const THREADS = [
   { d: "12.24", t: "10:40", text: "감사하다고 전해드려" },
   { d: "12.24", t: "10:44", me: true, text: "네" }
 ]},
-{ id: "shop", name: "수리점", kind: "person", tel: "010-0911-4072", msgs: [
+{ id: "shop", name: "수리점", kind: "person", tel: "010-0000-4072", msgs: [
   { d: "12.09", t: "17:22", text: "금성회 쪽 부품 들어왔어. 와서 가져가." },
   { d: "12.09", t: "17:40", me: true, text: "네. 내일 갈게요." },
   { d: "12.14", t: "10:03", text: "어제 장갑 두고 갔더라." },
